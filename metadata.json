@@ -1,0 +1,6 @@
+{
+  "name": "SHANKZZ — Animierter Kurzfilm",
+  "description": "Animiertes Graffiti-Kurzfilm-Video mit SHANKZZ: Sprühen, Flucht vor der Polizei und POV-Enthüllung an der Backsteinwand.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
